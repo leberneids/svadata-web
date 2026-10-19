@@ -11,7 +11,7 @@ here touches a client's data, and nothing here draws a fake UI.
 
 Prerequisites (see the runbook in 02_Projects/00_Guias/):
 
-    cd ../../02_Projects/sva/sva_repo
+    cd ../../sva_repo        # from 00_Pagina_web/ (sva_repo sits next to the vault)
     docker compose -f docker-compose.yml -f docker-compose.override.yml \
                    -f demo/docker-compose.demo.yml up -d timescaledb portal caddy
     SVA_DEMO=1 python3 scripts/demo_seed.py --days 21 --seed 7
