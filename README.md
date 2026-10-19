@@ -4,13 +4,18 @@ Web pública de **SVA Data**. Sitio estático, sin build: lo que hay en el repo 
 exactamente lo que se sirve.
 
 ```
-index.html          portada
+index.html          portada (el esquema del hero, la isométrica de #empresa y las
+                    maquetas del portal son SVG escritos dentro del HTML)
 servicios.html      redirección a /#empezamos (la página se fundió con la portada el 2026-09-17)
 assets/styles.css   estilos (único CSS)
+assets/app.js       animaciones y el chat desplazable de #empresa
 assets/sva-favicon.svg
-assets/build_hero_iso.py   genera la ilustración isométrica del hero
-assets/build_shots.py      captura el portal real (datos sintéticos) -> assets/img/
-assets/img/                capturas de producto + la imagen de Open Graph
+assets/img/og-planta.png   imagen para redes (Open Graph) — la única de img/ en uso
+assets/img/sva-logo.png    logo para datos estructurados
+assets/img/portal-*.webp   capturas de la versión anterior — sin uso
+assets/build_shots.py      legado: capturaba el portal para esas .webp — sin uso
+assets/build_hero_iso.py   legado: generaba la isométrica del hero antiguo; el bloque
+                           que reescribía (`hero-dia`) ya no existe — sin uso
 CNAME               dominio principal para GitHub Pages — no borrar
 robots.txt · sitemap.xml
 contenido_web.md    copy en markdown, fuente de los textos
@@ -21,17 +26,14 @@ contenido_web.md    copy en markdown, fuente de los textos
 `git push` a `main`. GitHub Pages reconstruye en ~1 minuto y publica en
 <https://svadata.com>. No hay panel que tocar.
 
-## Regenerar las capturas
+## Maquetas y capturas
 
-Las imágenes de `assets/img/` son capturas del portal real corriendo contra un
-taller sintético (CNC-01…CNC-08), nunca contra un cliente. Se rehacen con:
-
-```bash
-~/.venvs/web-fetch/bin/python assets/build_shots.py
-```
-
-Antes hay que levantar el portal con los datos de demo — el procedimiento completo
-está en el runbook del vault, `02_Projects/00_Guias/03_desplegar_web_svadata.md`.
+Las maquetas del portal de la portada son **SVG dibujados a mano dentro de
+`index.html`** sobre un taller sintético (CNC-01…09), nunca datos de un cliente; no
+hay comando que las regenere. Las capturas `.webp` y `build_shots.py` son de la
+versión anterior de la página. Si algún día vuelven a hacer falta capturas reales
+del portal, el procedimiento (datos de demo incluidos) está en el runbook del vault,
+`02_Projects/00_Guias/03_desplegar_web_svadata.md`.
 
 ## Desarrollo local
 
@@ -43,7 +45,8 @@ python3 -m http.server 8000
 
 ## Notas
 
-- Dos dependencias externas: Fontshare (Switzer) y Google Fonts (Source Serif 4).
+- Una dependencia externa: Google Fonts (Source Serif 4, Plus Jakarta Sans,
+  JetBrains Mono).
 - El fichero `CNAME` es lo que ata el dominio al sitio. Si se borra, Pages deja de
   servir en `svadata.com`.
 - Sitio estático: no procesa formularios y no debe contener nunca claves ni tokens

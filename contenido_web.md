@@ -25,8 +25,10 @@ HTML. No hace falta tocar código.
 Sustituye a la dirección oscura del 2026-09-22 (commit `c5a798f`).
 
 - Azul `#0B1B4D` (hero `#071235`), acento `#2F5BFF` y **ámbar `#FFB020` solo para señalar**:
-  marcadores, cotas y llamadas, nunca superficies. Sigue rompiendo la regla de marca
-  «monocromo navy sin acento»; `07_SVA_brand_design/` todavía describe la identidad anterior.
+  marcadores, cotas y llamadas, nunca superficies. Diverge de la regla de marca
+  «monocromo navy sin acento»; está documentado como registro web en
+  `07_SVA_brand_design/brand/DESIGN-LANGUAGE.md` §8, con la decisión de mantenerlo o
+  volver al navy estricto todavía pendiente.
 - Display en **Source Serif**, cuerpo en **Plus Jakarta Sans**, etiquetas y todo lo que es
   dato en **JetBrains Mono**.
 - Las **maquetas del portal van dibujadas en SVG**, no capturadas: nítidas a cualquier
@@ -82,7 +84,7 @@ Sustituye a la dirección oscura del 2026-09-22 (commit `c5a798f`).
 
 ---
 
-## 2b · La empresa entera (`#empresa`) — EN PRUEBA, rama `prueba-isometrico`
+## 2b · La empresa entera (`#empresa`) — publicada (commit `06610bc`, 2026-09-28)
 
 Sección en azul profundo, entre la cinta de fabricantes y «La plataforma».
 
@@ -112,8 +114,8 @@ Sección en azul profundo, entre la cinta de fabricantes y «La plataforma».
 > Al entrar esta sección, «La plataforma» pasa a fondo blanco y «Producto» a gris claro, para
 > que las franjas sigan alternando.
 >
-> **Por verificar antes de publicar:** el significado de SP9001 y la referencia del manual
-> (B-65285) están citados de memoria. Partes, fechas y horas son inventados.
+> Partes, fechas y horas del chat son de un taller sintético. El estado de verificación de
+> lo que afirma esta sección se lleva fuera de este repo (ver «Afirmaciones y su estado»).
 
 ---
 
@@ -235,14 +237,6 @@ al aprobar la página nueva. Si alguna hace falta, están en el historial:
 
 ## Afirmaciones y su estado
 
-| Afirmación | Estado |
-|---|---|
-| Conexión a máquinas de cualquier marca y edad | En producción para FANUC, MTConnect, OPC UA y robots; el resto vía la capa de conexión, **sin desplegar en cliente** |
-| Planta, alarmas, análisis, herramienta, informes | En producción |
-| Excel / Power BI contra los datos de planta | En producción |
-| El motivo de cada paro | **No**: se mide el paro, no la causa |
-| Cruce con el ERP (órdenes, escandallo, coste) | Diseñado; primera implantación en curso |
-| Preguntar en castellano | En el portal, sobre los datos de máquina |
-| Respuestas que citan el manual de la máquina y los partes de mantenimiento (chat de `#empresa`) | **No todavía** — visión |
-| Datos de almacén, calidad y mantenimiento en la capa (`#empresa`) | **No desplegado en cliente**; hoy en producción solo máquinas |
-| Documentos de la casa indexados (pautas, manuales) y coste en euros en las respuestas | **No todavía** — la maqueta del asistente los enseña como visión; dependen de indexar documentos y del cruce con el ERP |
+Es estado interno del producto, así que no vive en este repo público: está en el runbook
+del vault, `02_Projects/00_Guias/03_desplegar_web_svadata.md` → «Afirmaciones de la web
+y su estado». Cualquier frase nueva que prometa algo se apunta allí antes de publicarla.
