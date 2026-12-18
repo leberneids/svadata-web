@@ -19,64 +19,85 @@ HTML. No hace falta tocar código.
 
 ---
 
-## Dirección visual (2026-09-28)
+## Dirección visual (2026-12-18) — «minimal»
 
-«Plano técnico»: **franjas alternas azul / blanco** en vez de una página oscura continua.
-Sustituye a la dirección oscura del 2026-09-22 (commit `c5a798f`).
+Sustituye al «plano técnico» de franjas azul / blanco del 2026-09-28.
 
-- Azul `#0B1B4D` (hero `#071235`), acento `#2F5BFF` y **ámbar `#FFB020` solo para señalar**:
-  marcadores, cotas y llamadas, nunca superficies. Diverge de la regla de marca
-  «monocromo navy sin acento»; está documentado como registro web en
-  `07_SVA_brand_design/brand/DESIGN-LANGUAGE.md` §8, con la decisión de mantenerlo o
-  volver al navy estricto todavía pendiente.
-- Display en **Source Serif**, cuerpo en **Plus Jakarta Sans**, etiquetas y todo lo que es
-  dato en **JetBrains Mono**.
-- Las **maquetas del portal van dibujadas en SVG**, no capturadas: nítidas a cualquier
-  tamaño. El marco lleva la paleta de la web; **los estados de máquina llevan los colores
-  del portal real** (verde en marcha, azul en espera, amarillo pausa, naranja inactiva, rojo
-  parada, gris sin señal). Si el portal cambia de colores, se cambian aquí.
+- **Página blanca, navy como única tinta** (`#0A1858`). Sin acento, sin ámbar, sin
+  degradados de fondo, sin resplandores y sin líneas decorativas. Vuelve a la regla de
+  marca «monocromo navy».
+- **Una sola tipografía: Switzer** (Fontshare). **Nunca monoespaciada**, tampoco para
+  cifras ni etiquetas; las cifras van en Switzer con números tabulares. Tampoco etiquetas
+  en mayúsculas espaciadas.
+- **La barra de arriba** es lo único con azul: un tono muy suave, translúcido y con
+  desenfoque. «Cómo funciona» va sobre una franja gris azulada muy clara.
+- **Hilos del esquema rectos**, en ángulo recto con la esquina apenas redondeada. Nada de
+  curvas.
+- Las **maquetas van escritas en HTML dentro de `index.html`** (ya no son SVG). El marco
+  lleva la paleta de la web; **los estados de máquina llevan los colores del portal**
+  (verde en marcha, azul en espera, amarillo pausa, naranja inactiva, rojo parada, gris sin
+  señal). Si el portal cambia de colores, se cambian aquí.
+- Todo el CSS y el JS viven dentro de `index.html`. `assets/styles.css` y `assets/app.js`
+  son de la versión anterior y ya no se cargan.
 
 ---
 
 ## Barra de navegación
 
-- **Enlaces:** Plataforma (`#plataforma`) · Producto (`#producto`) · Soluciones (`#usos`) ·
-  Sectores (`#sectores`)
-- **Botón:** Hablemos → correo
+- **Enlaces:** Monitorización · AI · Apps (los tres abren su pestaña en `#producto`) ·
+  Cómo funciona (`#como`)
+- **Botón:** Pedir una demo → correo
 
 ---
 
 ## 1 · Hero (`#top`)
 
-- **Chip:** Hub de datos de planta
-- **Titular:** Deja de suponer. / Empieza a ver.
-  *(Dos golpes cortos, registro publicitario. Sustituye a «Todos tus datos operativos en un
-  solo sitio», que era una descripción, no un titular.)*
-- **Párrafo:** Un solo sitio donde entra todo lo que pasa en tu fábrica y del que sale
-  cualquier respuesta que necesites.
-  *(Las metaetiquetas `og:description` y el JSON-LD conservan la versión larga, con
-  «máquinas, calidad, órdenes, energía».)*
-- **Botones:** Ver la plataforma → `#plataforma` · Pedir una demo → correo
-- **Diagrama:** esquema de izquierda a derecha. **Ocho fuentes** a la izquierda (Máquinas ·
-  Sensores · Calidad · Órdenes · Mantenimiento · Energía · Almacén · Operarios), **SVA** en
-  el centro con su resplandor, y cinco salidas a la derecha (Planta en vivo · Análisis ·
-  Informes · Excel · Power BI · IA para tu planta). Cables curvos; solo se mueven los pulsos.
-- **Fuera del esquema, a propósito (2026-09-28):** la lista Fuentes / Refresco / Histórico /
-  Escrituras, el «recoge · guarda · escribe» de la caja, la cota «8 fuentes · 1 sitio ·
-  cualquier respuesta», la llamada «01 — en tu nave», los puntos fijos y todo el ámbar.
-- **Fondo:** resplandor azul difuminado detrás del esquema.
+- **Titular:** Industrial data that works.
+  *(En inglés, a propósito. Es también el título de la pestaña y de las tarjetas para
+  redes. El resto de la página va en castellano.)*
+- **Párrafo:** SVA Data se conecta a tus máquinas y a los sistemas que ya usas, y ordena lo
+  que recoge. Encima van la monitorización de tu planta, una AI que conoce tu empresa y
+  apps hechas para tu proceso.
+- **Botones:** Pedir una demo → correo · Ver el producto → `#producto`
+- Se escribe **«AI»**, no «IA».
 
-> El mensaje ya no es «monitorizamos máquinas» sino **«somos el sitio donde entra todo»**.
-> Por eso desapareció la isométrica con las CNC.
+### El esquema (`#flow`)
+
+De izquierda a derecha, sin títulos de columna.
+
+- **Lo que entra (8):** Máquinas · Sensores · Calidad · Órdenes · Mantenimiento · Energía ·
+  Almacén · Operarios.
+- **El centro:** una ventana como una pestaña de la app, «Taller-Demo · en directo», con
+  los datos ya ordenados por departamento:
+
+  | Departamento | Dentro |
+  |---|---|
+  | Producción | Telemetría · Órdenes · Energía · Turnos |
+  | Mantenimiento | GMAO → Herramientas · Partes |
+  | Calidad | Medidas |
+  | Almacén | Material |
+
+- **Lo que sale (6), en este orden:** Planta en vivo (Toda la nave en una pantalla) ·
+  **AI** (Una AI que conoce tu empresa; la única tarjeta en navy) · Análisis (Dónde se va el
+  tiempo) · Informes (Solos, cada semana) · Excel y Power BI (Tus tablas, siempre al día) ·
+  Apps a medida (Software para tu proceso). Cada una abre su pestaña y su vista en
+  `#producto`.
+- **Cómo se mueve:** en reposo solo corren puntos pequeños. Al pasar por una fuente, una
+  etiqueta con un dato de muestra viaja por su hilo y queda escrita en su fila del árbol; de
+  ahí sale otra, en navy, hacia las salidas que usan esa fuente. Una salida enciende las
+  fuentes que la alimentan; una fila del árbol, sus fuentes y sus salidas; la cabecera de la
+  ventana, todo.
+- Los valores que viajan son de un taller sintético y están en el `<script>` de
+  `index.html` (`SRC` y `OUT`).
 
 ---
 
-## 2 · Cinta de fabricantes
+## 2 · Fabricantes
 
 - **Etiqueta:** Nos conectamos a lo que ya tienes
 - **Nombres:** FANUC · Siemens · Heidenhain · Mitsubishi · Fagor · Okuma · DMG MORI · Mazak ·
   Haas · Doosan · Hurco · Brother · Universal Robots · ABB · KUKA · Omron · Beckhoff ·
-  Allen-Bradley
+  Allen-Bradley. Lista fija, sin cinta en movimiento.
 
 > **Nombres en tipografía, nunca sus logos.** Son marcas registradas: usarlas sugiere que
 > esas empresas te respaldan. Si algún día hay acuerdo de partner firmado, entonces sí — y
@@ -84,126 +105,94 @@ Sustituye a la dirección oscura del 2026-09-22 (commit `c5a798f`).
 
 ---
 
-## 2b · La empresa entera (`#empresa`) — publicada (commit `06610bc`, 2026-09-28)
+## 3 · Las tres ofertas (`#producto`)
 
-Sección en azul profundo, entre la cinta de fabricantes y «La plataforma».
+- **Titular:** De la máquina a las apps de tu empresa.
+- **Párrafo:** Tres ofertas sobre los mismos datos. Cada una se apoya en la anterior y
+  demuestra su valor antes de empezar la siguiente.
+- Tres pestañas. Cada una: título · frase · lista · ventana con maqueta.
 
-- Sin eyebrow.
-- **Titular:** Toda la empresa, en un sitio.
-- **Párrafo:** Descubre con preguntas.
-- **Ilustración:** isométrica animada. Seis salas sueltas (Administración · Oficina técnica ·
-  Mantenimiento · Calidad · Almacén) alrededor de la Fábrica, que es la nave grande. De cada
-  sala sube un flujo a la capa SVA; sobre la capa, una persona pregunta y un chat responde.
-  Generada por script; solo se mueven los datos.
-- **Chat (se puede desplazar), tres preguntas:**
-  1. ¿Por qué paró ayer CNC-03? → parada de 4 h 12 min por la alarma SP9001 (SSPA:01 MOTOR
-     OVERHEAT).
-  2. ¿Qué significa esa alarma? → según el manual: sobrecalentamiento del motor de husillo, y
-     qué revisar.
-  3. ¿Cuándo se hizo el último servicio técnico? → fecha e intervención, de los partes.
+### 01 · Monitorización — «Tu planta en tiempo real, con todo el histórico.»
+La máquina dice qué pasó. Tu sistema de gestión dice para qué orden. Juntos, cada paro
+tiene su duración y su contexto.
+La nave entera en una pantalla · Paros medidos en la máquina, no en un parte · Tiempos
+reales frente a los previstos · Informes que llegan solos.
+**Vistas de la ventana:** En vivo (tiles con los colores de estado) · Análisis (en marcha
+por máquina y top de paros) · Informes (informe semanal de la semana 38).
 
-| Etiqueta | Sala | Texto |
-|---|---|---|
-| La sala principal | Fábrica | Estado, ciclos, paros y alarmas de cada máquina, leídos del control sin tocar el programa. |
-| Órdenes | Oficina técnica | Qué orden y qué programa corría en cada momento. |
-| Costes | Administración | El sistema de gestión que ya usas: referencias, escandallos y costes. |
-| Medidas | Calidad | Medidas y defectos, atados a la pieza y a la máquina. |
-| Intervenciones | Mantenimiento | Qué se reparó, cuándo y cuánto estuvo parada. |
-| Material | Almacén | Lo que entra y sale, junto a lo que se fabrica. |
+### 02 · AI — «Una AI que conoce tu empresa.»
+Tus manuales, tus partes y tus hojas de proceso, junto a lo que cuentan las máquinas. Sin
+contexto, una AI adivina. Con él, razona.
+Preguntas como hablas · Enseña de dónde sale cada respuesta · Da el mismo número que tus
+pantallas · El saber de la casa, dentro.
+**Ventana:** dos preguntas sobre CNC-03 (por qué paró ayer; cuándo fue el último servicio
+técnico), con las fuentes citadas debajo de cada respuesta.
 
-> Al entrar esta sección, «La plataforma» pasa a fondo blanco y «Producto» a gris claro, para
-> que las franjas sigan alternando.
->
-> Partes, fechas y horas del chat son de un taller sintético. El estado de verificación de
-> lo que afirma esta sección se lleva fuera de este repo (ver «Afirmaciones y su estado»).
-
----
-
-## 3 · La plataforma (`#plataforma`)
-
-- **Eyebrow:** La plataforma
-- **Titular:** Conecta una vez. Responde siempre.
-- **Párrafo:** Cuatro pasos, y a partir del segundo cada pregunta nueva ya no es un proyecto
-  nuevo.
-
-| # | Paso | Texto |
-|---|---|---|
-| 01 | Conectar | Leemos lo que ya tienes: máquinas de cualquier edad, sensores, calidad y tu sistema de gestión. Sin tocar programas ni redes. |
-| 02 | Unificar | Todo con el mismo nombre y la misma hora. Una parada y la orden que corría dejan de ser dos datos sueltos. |
-| 03 | Usar | Pantallas, alarmas, informes y tu Excel de siempre. Cada equipo entra por donde le conviene, a lo mismo. |
-| 04 | Preguntar | Con los datos ordenados se les puede preguntar en castellano, y la respuesta cita de dónde sale. |
-
----
-
-## 4 · Producto (`#producto`)
-
-- **Titular:** Empiezas viendo. Acabas preguntando.
-- Sin eyebrow y sin párrafo. **No se habla de niveles** (2026-09-28): tres bloques seguidos,
-  cada uno con título · frase · lista · maqueta.
-
-### «Tu planta, en directo.»
-Qué produce, qué está parado y desde cuándo. Sin llamar a nadie y sin que nadie apunte nada
-a mano.
-La nave entera en una pantalla · Reparto del tiempo y top de paros · Alarmas agrupadas por
-las que se repiten · Vida y desgaste de herramienta.
-**Maqueta:** Planta · en vivo (tiles con los colores de estado del portal).
-
-### «Nos conectamos a todos tus sistemas.»
-Indexamos y ordenamos los datos. Para que tú puedas decidir.
-Tiempo real de máquina por orden · Ciclo real frente al del escandallo · Coste por pieza y
-margen por referencia · Lo que cuesta cada parada, en euros.
-**Maqueta:** Análisis · el mes, con el reparto en los **seis estados** del portal (En marcha ·
-En espera · Pausa · Inactiva · Parada · Sin señal) y su leyenda en píldoras.
-
-### «Creamos una IA con tus datos.»
-Tus pautas, tus manuales y tus hojas de proceso, indexados junto a lo que cuentan las
-máquinas. Preguntas en castellano y te enseña de dónde sale la respuesta.
-Preguntas en lenguaje normal · El saber de la casa, dentro · Cada respuesta cita máquina y
-orden.
-**Maqueta:** Pregunta · el asistente. Dos preguntas de ejemplo sobre CNC-03 (por qué hizo
-menos piezas; cuánto ha costado), con las fuentes citadas debajo de cada respuesta.
+### 03 · Apps a medida — «Software para tu proceso.»
+Herramientas hechas con cada equipo, sobre los mismos datos. Nos adaptamos a vosotros, no
+al revés.
+Calidad: ¿de dónde salió esta pieza? · Mantenimiento: ¿qué máquina para más que de
+costumbre? · Dirección: ¿cuánto tarda de verdad cada referencia? · Y tu Excel de siempre,
+al día.
+**Vistas de la ventana:** Trazabilidad (pieza nº de serie 24-08817: reclamación → pieza →
+máquina → turno → alarma → lote de material) · Excel y Power BI (tabla de órdenes con ciclo
+real frente al previsto).
 
 > **Nunca escribir «planificación» ni «gestión de operaciones».** Eso es un MES; SVA lee el
 > MES y el ERP, no los sustituye.
 
 ---
 
-## 5 · Soluciones (`#usos`)
+## 4 · Cómo funciona (`#como`)
 
-**Titular:** Lo que te piden el primer día
+- **Titular:** Conecta una vez. Responde siempre.
+- **Párrafo:** Debajo de las tres ofertas hay una sola capa de datos. Lo que se conecta
+  para la primera lo usan las otras dos.
 
-Visibilidad · Paros · Utilización · Herramienta · Alarmas · Informes · Capacidad · Energía,
-cada uno con su título y una línea.
-
-- **Informes:** «Informes automatizados» — Sin pelearte con el equipo de datos.
-
----
-
-## 6 · Por equipo (`#equipos`)
-
-**Titular:** La misma verdad, desde cada silla
-
-Dirección · Producción · Mantenimiento · Calidad · Planta · Informática.
+| # | Paso | Texto |
+|---|---|---|
+| 01 | Conectar | Leemos lo que ya tienes: máquinas de cualquier edad, sensores, calidad y tu sistema de gestión. |
+| 02 | Unificar | Todo con el mismo nombre y la misma hora. Una parada y la orden que corría dejan de ser dos datos sueltos. |
+| 03 | Usar | Pantallas, alarmas, informes y tu Excel de siempre. Cada equipo entra por donde le conviene. |
+| 04 | Preguntar | Con los datos ordenados se les puede preguntar en castellano, y la respuesta cita de dónde sale. |
 
 ---
 
-## 7 · Por sector (`#sectores`)
+## 5 · Por equipo (`#equipos`)
 
-**Titular:** Industria pequeña y mediana
-**Párrafo:** Empresas donde el turno lo dirige la experiencia de tres personas. No hay
-departamento de datos, y no hace falta.
+- **Titular:** La misma verdad, desde cada silla.
+- **Párrafo:** Para industria pequeña y mediana. No hay departamento de datos, y no hace
+  falta.
 
-Talleres de mecanizado · Proveedores de automoción · Metalurgia y estampación · Plástico e
-inyección · Bienes de equipo · Alimentación y envasado.
+| Equipo | Texto |
+|---|---|
+| Dirección | Un número que nadie discute: la misma definición para todos los departamentos. |
+| Producción | El turno según pasa, no al día siguiente. |
+| Mantenimiento | Lo que se repite y lo que avisa antes de romper. |
+| Calidad | Qué condiciones había cuando salió ese lote. |
+| Planta | Nadie rellena partes. La máquina lo cuenta sola. |
+| Informática | Nada que mantener. En tu red y sin tocar las máquinas. |
+
+- **Sectores (una línea):** mecanizado, automoción, metal y estampación, plástico e
+  inyección, bienes de equipo, alimentación y envasado.
 
 ---
 
-## 8 · Cierre (`#empezamos`)
+## 6 · Garantías (sin `id`)
+
+| Título | Texto |
+|---|---|
+| Sin tocar tus máquinas | Leemos del control. No cambiamos programas ni redes. |
+| Con lo que ya tienes | Máquinas de cualquier edad y el sistema de gestión que ya usas. |
+| Tu planta, tus datos | Lo que se recoge es tuyo. Te lo quedas, sigas con nosotros o no. |
+
+---
+
+## 7 · Cierre (`#empezamos`)
 
 - **Titular:** Un mes con tus datos.
 - **Párrafo:** Miramos tu fábrica, conectamos lo que haya y te sientas delante de tu número.
-  Te lo quedas, sigas con nosotros o no.
-- **Botones:** Pedir una demo · Quiero saber mi número
+- **Botón:** Pedir una demo → correo
 
 > **El `id` es obligatorio:** `servicios.html` redirige a `/#empezamos`.
 
@@ -211,27 +200,31 @@ inyección · Bienes de equipo · Alimentación y envasado.
 
 ## Maquetas
 
-Las tres maquetas de `#producto` son SVG escritos dentro de `index.html`; no hay comando
-que las regenere. Llevan un taller sintético (CNC-01…09), nunca datos de un cliente.
+Todas las maquetas llevan un taller sintético (CNC-01…08), nunca datos de un cliente, y
+están escritas a mano en `index.html`; no hay comando que las regenere.
 
-`assets/img/portal-*.webp` y `assets/build_shots.py` son de la versión anterior y ya no se
-usan en la página. `og-planta.png` sigue siendo la imagen para redes.
+`assets/img/portal-*.webp` y `assets/build_shots.py` son de una versión anterior y no se
+usan. `og-planta.png` sigue siendo la imagen para redes.
 
 Runbook de despliegue: `02_Projects/00_Guias/03_desplegar_web_svadata.md`.
 
 ---
 
-## Lo que se perdió en este cambio
+## Lo que se perdió en este cambio (2026-12-18)
 
-La versión anterior (commit `a5dbba1`) tenía cosas que esta no, y se quitaron **a sabiendas**
-al aprobar la página nueva. Si alguna hace falta, están en el historial:
+Se quitó **a sabiendas** al aprobar la página minimal. Está en el historial (commit
+`07d8ee0` y anteriores):
 
-- El «para quién» de cada nivel.
-- Las notas honestas («los paros se miden solos; el motivo lo pones tú», «cada ERP es
-  distinto»).
-- La tabla «Margen por referencia» con la fila REF-0875.
-- Las secciones «Sin riesgo» y el detalle de «Cómo empezamos» (Día 1-2 · Semana 1 · Día 30).
-- La sección «La instalación» (mini-PC, histórico, una sola puerta) y su fila de cifras.
+- El titular «Deja de suponer. / Empieza a ver.» y el chip «Hub de datos de planta».
+- La sección «Toda la empresa, en un sitio.» (`#empresa`) con la isométrica animada y su
+  chat de tres preguntas.
+- Las rejillas «Lo que te piden el primer día» (`#usos`, ocho tarjetas) y «Por sector»
+  (`#sectores`, seis tarjetas). Los sectores quedan en una línea.
+- El reparto del tiempo en los seis estados y la tendencia diaria de la maqueta de Análisis.
+- Las cifras en euros de la maqueta del asistente.
+- El segundo botón del cierre, «Quiero saber mi número».
+
+Lo que se perdió en el cambio anterior (2026-09-28) sigue en el historial de este fichero.
 
 ---
 
