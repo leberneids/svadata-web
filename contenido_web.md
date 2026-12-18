@@ -190,9 +190,13 @@ real frente al previsto).
 
 ## 7 · Cierre (`#empezamos`)
 
-- **Titular:** Un mes con tus datos.
-- **Párrafo:** Miramos tu fábrica, conectamos lo que haya y te sientas delante de tu número.
-- **Botón:** Pedir una demo → correo
+- **Titular:** Agenda un discovery.
+  *(Desde 2026-12-19. Sustituye a «Un mes con tus datos.»: la entrada ya no es un mes de
+  medición.)*
+- **Párrafo:** Visitamos tu planta y te llevas por escrito el censo de tus equipos, la
+  arquitectura a medida y una estimación cerrada. Sin compromiso: el documento es tuyo,
+  sigas o no.
+- **Botón:** Agendar un discovery → correo (asunto «Quiero agendar un discovery»)
 
 > **El `id` es obligatorio:** `servicios.html` redirige a `/#empezamos`.
 
